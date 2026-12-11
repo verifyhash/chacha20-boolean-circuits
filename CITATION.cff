@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these ChaCha20 Boolean circuits, please cite this release."
+title: "ChaCha20 Boolean Circuits: 61,444 Gates (10,400 ANDs) and AND-Depth 465"
+version: "1.0.0"
+date-released: "2026-12-11"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/chacha20-boolean-circuits"
